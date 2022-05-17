@@ -1,5 +1,6 @@
 In case of screen printing, first off all follow on process of screen printing step by step so the first step is to be prepared a design for printing on garments or fabric. now, make a mash screen for printing with the help of wooden frame. prepare of photo emulsion solutions for coating on screen. and then dry in dark light.
-![](https://textilesgreen.in/wp-content/uploads/2019/08/1565870231383.jpg)
+![]
+(https://textilesgreen.in/wp-content/uploads/2019/08/1565870231383.jpg)
 
 In textile printing industry screen printing is easily done if you care on process of screen printing step by step according this process it easy to print on textiles fabrics. garmets will print with different types of printing methods but screen printing is very easier methods because it is easy to handle and in case of screen printing no more space is required. this machine is not more bigger campare with textile dyeing machine. and screen printing machine is not more expensive campare with textile dyeing machine. In this methods no more workers is required for printing in textile industry. and printing process is not more costly compare with yarn dyeing or fabric dyeing process.
 
