@@ -8,7 +8,7 @@
 |06|Do you want your card stamped on both sides?|Print only one side|---|YES|
 |07|What shape do you want your stamp?|Square shaped|---|---|YES|
 |08|machine should run manually or automatic?|Automatic|YES|
-|09|What must be the size of the machine?|1.5*1.5*1.5|---|---|YES|
+|09|What must be the size of the machine?|1.5 * 1.5 * 1.5|---|---|YES|
 |10|How many types of stamps do you want?|1 types|---|---|YES|
 |11|Sense whether the card is stamped or not?|YES|---|YES|
 |12|Do you want your stamped paper to be packed?|YES|---|YES|
