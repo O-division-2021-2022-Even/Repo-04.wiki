@@ -3,6 +3,8 @@
 ### Individual Components
 #### 1.Rubber wheel
 ![rubber wheel](https://user-images.githubusercontent.com/105259259/176001397-3c12feea-1dcc-4421-ab44-77d0e4455fc8.png)
+#### 2.Rod
+![image](https://user-images.githubusercontent.com/105259259/176002162-396b9b8d-ff30-482b-be2c-8e9b10c56c03.png)
 
 ## 6.4 BILL OF MATERIALS(BOM)
 
