@@ -1,4 +1,6 @@
-#Bill of materials
+# VIRTUAL IMPLEMENTATION
+## 6.1 3D MODELLING
+### Individual Components
 ## 6.4 BILL OF MATERIALS(BOM)
 
 |Sl.no| Part name| Material with which the part is made up of| Description about the part| Quantity required| Fabrication process if needed|
