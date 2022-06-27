@@ -11,10 +11,12 @@
 ![image](https://user-images.githubusercontent.com/105259259/176003458-cf205fd0-5f17-4be2-bcf4-8a57dee01efc.png)
 #### 5.Acrylic stand
 ![image](https://user-images.githubusercontent.com/105259259/176003908-f6351a07-1e6e-45a1-8ff0-81881e762b97.png)
-#### 6.Base
+#### 6. Top base
 ![image](https://user-images.githubusercontent.com/105259259/176007394-b5409cf2-0385-4ee3-897e-052bc848e3a9.png)
 #### 7.Side support stand
 ![image](https://user-images.githubusercontent.com/105259259/176007854-0a3f9288-4b4a-4ffb-b2bf-3d1d01dc8387.png)
+#### 8.Base
+![image](https://user-images.githubusercontent.com/105259259/176008219-ae5e5735-a6dc-44a9-9ad8-af6d9dd1aa29.png)
 
 
 ## 6.4 BILL OF MATERIALS(BOM)
