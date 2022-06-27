@@ -11,22 +11,21 @@
 
 ## 6.4 BILL OF MATERIALS(BOM)
 
+
 |Sl.no| Part name| Material with which the part is made up of| Description about the part| Quantity required| Fabrication process if needed|
 |-----|----------|-------------------------------------------|---------------------------|------------------|------------------------------|
 |1.| Stepper motor|---|---|2|---|
 |2.| IR sensor|---|---|1|---|
-|3.| ||---|1|Glue gun|
+|3.| Wheels|Rubber|3|---|
 |4.| Box| Foam sheet|---|1|---|
-|5.| Print screen frame| Foam sheet|---|1|---|
-|6.| Squeeze movement frame| Foam sheet|---|1|Screws|
-|7.| Squeeze movement| Foam sheet, Sticks|---|3|---|
-|8.| Outer frame of squeeze|---|---|1|---|
-|9.| Adapter|---|---|1|---|
-|10.| Plastisol Ink|---|---|1|---|
-|11.| ---|---|---|10|---|
-|12.| Timing belt| Rexin sheet|---|1|---|
+|5.| Stamping frame| Paper|---|as required|---|
+|6.| Stamp| Latex rubber|---|1|---|
+|9.| Solenoid|---|---|1|---|
+|10.|Stamp pad|---|---|1|---|
+|11.| Base|Foam board|---|1|---|
+|12.| Timing belt| Neoprene|---|1|---|
 |13.| Ball bearing|---|---|4|---|
-|14.| String|---|---|---|---|
+|14.| ---|---|---|---|---|
 |15.| Rollers|nylon pipe|---|2|---|
 |16.| Aurdino mega 2560|---|---|1|---|
 |17.| Bread board|---|---|1|---|
