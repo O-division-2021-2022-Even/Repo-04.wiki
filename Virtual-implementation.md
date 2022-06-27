@@ -1,6 +1,8 @@
 # VIRTUAL IMPLEMENTATION
 ## 6.1 3D MODELLING
 ### Individual Components
+![rubber wheel](https://user-images.githubusercontent.com/105259259/176001397-3c12feea-1dcc-4421-ab44-77d0e4455fc8.png)
+
 ## 6.4 BILL OF MATERIALS(BOM)
 
 |Sl.no| Part name| Material with which the part is made up of| Description about the part| Quantity required| Fabrication process if needed|
