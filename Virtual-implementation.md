@@ -9,7 +9,7 @@
 ![image](https://user-images.githubusercontent.com/105259259/176002672-72d28074-78a2-4aaf-ab6a-3f277b814525.png)
 #### 4.Rod
 ![image](https://user-images.githubusercontent.com/105259259/176003458-cf205fd0-5f17-4be2-bcf4-8a57dee01efc.png)
-#### 5.acrylic stand
+#### 5.Acrylic stand
 ![image](https://user-images.githubusercontent.com/105259259/176003908-f6351a07-1e6e-45a1-8ff0-81881e762b97.png)
 
 
