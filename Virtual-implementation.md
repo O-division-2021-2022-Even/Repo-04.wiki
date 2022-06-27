@@ -7,6 +7,8 @@
 ![image](https://user-images.githubusercontent.com/105259259/176002162-396b9b8d-ff30-482b-be2c-8e9b10c56c03.png)
 #### 3.Stamp
 ![image](https://user-images.githubusercontent.com/105259259/176002672-72d28074-78a2-4aaf-ab6a-3f277b814525.png)
+#### 4.Rod
+![image](https://user-images.githubusercontent.com/105259259/176003458-cf205fd0-5f17-4be2-bcf4-8a57dee01efc.png)
 
 
 ## 6.4 BILL OF MATERIALS(BOM)
