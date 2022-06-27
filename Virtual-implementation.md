@@ -5,7 +5,7 @@
 ![rubber wheel](https://user-images.githubusercontent.com/105259259/176001397-3c12feea-1dcc-4421-ab44-77d0e4455fc8.png)
 #### 2.Rod
 ![image](https://user-images.githubusercontent.com/105259259/176002162-396b9b8d-ff30-482b-be2c-8e9b10c56c03.png)
-#### Stamp
+#### 3.Stamp
 ![image](https://user-images.githubusercontent.com/105259259/176002672-72d28074-78a2-4aaf-ab6a-3f277b814525.png)
 
 
