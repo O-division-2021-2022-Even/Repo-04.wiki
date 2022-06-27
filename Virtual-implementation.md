@@ -17,6 +17,8 @@
 ![image](https://user-images.githubusercontent.com/105259259/176007854-0a3f9288-4b4a-4ffb-b2bf-3d1d01dc8387.png)
 ### 8.Base
 ![image](https://user-images.githubusercontent.com/105259259/176008219-ae5e5735-a6dc-44a9-9ad8-af6d9dd1aa29.png)
+### 9. DC Motor
+![image](https://user-images.githubusercontent.com/105259259/176010287-f3e1b093-1b3e-41e1-8c91-0019bd33aa25.png)
 
 
 ## 6.4 BILL OF MATERIALS(BOM)
