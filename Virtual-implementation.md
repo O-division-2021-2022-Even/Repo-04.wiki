@@ -41,21 +41,21 @@
 
 |Sl.no| Part name| Material with which the part is made up of| Description about the part| Quantity required| Fabrication process if needed|
 |-----|----------|-------------------------------------------|---------------------------|------------------|------------------------------|
-|1.| Stepper motor|---|---|2|---|
-|2.| IR sensor|---|---|1|---|
-|3.| Wheels|Rubber|---|3|
-|4.| Box| Foam sheet|---|1|---|
+|1.| Stepper motor|---|It rotates the timing belt in desired direction|1|---|
+|2.| IR sensor|---|To sense the paper|1|---|
+|3.| Wheels|Rubber|To move the paper|3|
+|4.| Box| Foam sheet|To collect the papers|1|---|
 |5.| Stamping frame| Paper|---|as required|---|
-|6.| Stamp| Latex rubber|---|1|---|
-|7.| Solenoid|---|---|1|---|
-|8.|Stamp pad|---|---|1|---|
+|6.| Stamp| Latex rubber|To stamp on paper|1|---|
+|7.| Solenoid|---|To move the stamp in y-axis|1|---|
+|8.|Stamp pad|---|To refill ink|1|---|
 |9.| Base|Foam board|---|1|---|
-|10.| Timing belt| Neoprene|---|1|---|
-|11.| Ball bearing|---|---|4|---|
-|12.| ---|---|---|---|---|
-|13.| Rollers|nylon pipe|---|2|---|
+|10.| Timing belt| Neoprene|To move the stamping unit in x-axis|1|---|
+|11.| Ball bearing|---|To reduce friction in wheels of moving unit|4|---|
+|12.|Stepper motor 2|---|To move the papers|1|---|
+|13.| Rollers|Hollow Steel rod|To hold the wheels of moving unit|2|---|
 |14.| Aurdino mega 2560|---|---|1|---|
-|15.| Bread board|---|---|1|---|
+|15.| Bread board|---|For connections|1|---|
 
 
 # Circuit 
