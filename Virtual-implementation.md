@@ -19,9 +19,12 @@
 ![image](https://user-images.githubusercontent.com/105259259/176008219-ae5e5735-a6dc-44a9-9ad8-af6d9dd1aa29.png)
 ### 9. DC Motor
 ![image](https://user-images.githubusercontent.com/105259259/176010287-f3e1b093-1b3e-41e1-8c91-0019bd33aa25.png)
+# 6.3 FLOWCHART
+## 6.3.3 Entire Model:
+![image](https://user-images.githubusercontent.com/105259259/176066052-e789f8c7-0234-4a49-bdaa-df72bb420d4a.png)
 
 
-## 6.4 BILL OF MATERIALS(BOM)
+# 6.4 BILL OF MATERIALS(BOM)
 
 
 |Sl.no| Part name| Material with which the part is made up of| Description about the part| Quantity required| Fabrication process if needed|
