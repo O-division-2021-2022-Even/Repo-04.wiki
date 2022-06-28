@@ -53,3 +53,13 @@
 |15.| Rollers|nylon pipe|---|2|---|
 |16.| Aurdino mega 2560|---|---|1|---|
 |17.| Bread board|---|---|1|---|
+
+# Circuit 
+## INDICATION UNIT
+![image](https://user-images.githubusercontent.com/105006852/176083751-4c3f9ce2-6cce-4fc8-aee7-80ee2636577f.png)
+## MOVING UNIT
+![image](https://user-images.githubusercontent.com/105006852/176083811-63147069-29dd-46d3-8b4d-607976d19c64.png)
+## WHOLE UNIT 
+![image](https://user-images.githubusercontent.com/105006852/176083865-6683ae9c-79de-4905-bc70-9c0589c58ab7.png)
+
+
