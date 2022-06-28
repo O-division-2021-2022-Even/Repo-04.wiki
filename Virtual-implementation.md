@@ -22,6 +22,8 @@
 # 6.3 FLOWCHART
 ## 6.3.1 Paper handling Unit
 ![image](https://user-images.githubusercontent.com/105259259/176067450-20879223-5830-4484-b315-c5ec07727c23.png)
+## 6.3.2 Stamp and inkpad holding Unit
+![image](https://user-images.githubusercontent.com/105259259/176068926-8bf99083-867a-4f42-b342-6fb83b0611b7.png)
 
 
 ## 6.3.3 Entire Model:
