@@ -19,6 +19,7 @@
 ![image](https://user-images.githubusercontent.com/105259259/176008219-ae5e5735-a6dc-44a9-9ad8-af6d9dd1aa29.png)
 ### 9. DC Motor
 ![image](https://user-images.githubusercontent.com/105259259/176010287-f3e1b093-1b3e-41e1-8c91-0019bd33aa25.png)
+
 # 6.3 FLOWCHART
 ## 6.3.1 Paper handling Unit
 ![image](https://user-images.githubusercontent.com/105259259/176069923-525f9ed0-c463-4b89-b158-6adbdbfc70c1.png)
