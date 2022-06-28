@@ -21,6 +21,8 @@
 ![image](https://user-images.githubusercontent.com/105162232/176084246-ffbbf0fd-f871-435d-8f09-0888e3b00d8d.png)
 ### 10.Timing belt
 ![image](https://user-images.githubusercontent.com/105259259/176084302-08369e5d-ce28-41f8-9dd5-b4edfb2407df.png)
+### FINAL MODEL
+<img width="653" alt="image" src="https://user-images.githubusercontent.com/105259155/176085433-d4a9b1c8-59af-4439-a839-8e814aa38007.png">
 
 
 
