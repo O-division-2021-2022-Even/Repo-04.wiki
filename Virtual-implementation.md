@@ -21,7 +21,8 @@
 ![image](https://user-images.githubusercontent.com/105259259/176010287-f3e1b093-1b3e-41e1-8c91-0019bd33aa25.png)
 # 6.3 FLOWCHART
 ## 6.3.1 Paper handling Unit
-![image](https://user-images.githubusercontent.com/105259259/176067257-7aab0d0a-464b-4bf4-85e7-2fdfd15ca942.png)
+![image](https://user-images.githubusercontent.com/105259259/176067450-20879223-5830-4484-b315-c5ec07727c23.png)
+
 
 ## 6.3.3 Entire Model:
 ![image](https://user-images.githubusercontent.com/105259259/176066052-e789f8c7-0234-4a49-bdaa-df72bb420d4a.png)
