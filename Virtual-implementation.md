@@ -17,7 +17,7 @@
 ![image](https://user-images.githubusercontent.com/105259259/176007854-0a3f9288-4b4a-4ffb-b2bf-3d1d01dc8387.png)
 ### 8.Base
 ![image](https://user-images.githubusercontent.com/105259259/176008219-ae5e5735-a6dc-44a9-9ad8-af6d9dd1aa29.png)
-### 9. DC Motor
+### 9. Stepper Motor
 <img width="386" alt="stepper " src="https://user-images.githubusercontent.com/105006852/176082228-5576f8f1-ff8f-4d53-8a07-ada882e510c2.png">
 
 
